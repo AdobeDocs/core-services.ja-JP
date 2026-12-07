@@ -1,6 +1,6 @@
 ---
 title: ユーザーおよび製品ライセンス管理
-description: Admin Console for CX Enterprise アプリケーションのユーザーと製品ライセンスを管理します。
+description: Admin Console for CX Enterpriseアプリケーションのユーザーと製品ライセンスを管理します。
 index: true
 feature: Admin Console
 topic: Administration
@@ -45,7 +45,7 @@ ht-degree: 8%
 
 Adobe [Admin Console](https://adminconsole.adobe.com/enterprise/)では、ユーザーと製品ライセンスを管理できます。 すべてのAdobe アプリケーションに適用される一般的なID管理に関するヘルプについては、[&#x200B; エンタープライズ版およびグループ版の管理者ガイド &#x200B;](https://helpx.adobe.com/jp/enterprise/admin-guide.html)を参照してください。
 
-このページでは、CX Enterprise管理者に特に役立つ情報を提供し、役割を定義し、エンタープライズガイドの一般的なユーザーおよび製品管理のトピックへのリンクを提供します。
+このページでは、CX Enterprise管理者に特に役立つ情報を提供し、役割を定義し、エンタープライズガイドの一般的なユーザー管理と製品管理のトピックへのリンクを提供します。
 
 ## Admin Consoleの管理者
 
@@ -103,7 +103,7 @@ Admin Consoleで管理者として作業を開始する際に必要になる可�
 | [!DNL Commerce] | [Configure the Commerce Admin Integration with Adobe ID](https://experienceleague.adobe.com/ja/docs/commerce-admin/start/admin/ims/adobe-ims-config) |
 | [!DNL Dynamic Media Classic] | [Administration setup](https://experienceleague.adobe.com/ja/docs/dynamic-media-classic/using/setup/administration-setup#user_administration) |
 | [!DNL Experience Manager as a Cloud Service] |  [Accessing the Admin Console](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/onboarding/journey/admin-console) |
-| [!DNL Experience Platform] <p>[!DNL Data Collection] | [Access control UI overview](https://experienceleague.adobe.com/ja/docs/experience-platform/access-control/ui/overview) <p>[Permission management for data collection in Experience Platform](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/permissions)|
+| [!DNL Experience Platform] <p>[!DNL Data Collection] | [Access control UI overview](https://experienceleague.adobe.com/ja/docs/experience-platform/access-control/ui/overview) <p>[Permission management for data collection in Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/collection/permissions)|
 | [!DNL GenStudio for Performance Marketing] | [Provision Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/ja/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning) |
 | [!DNL Journey Optimizer] | [Manage users and roles](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/access-control/permissions) |
 | [!DNL Journey Optimizer B2B Edition] | [User management](https://experienceleague.adobe.com/ja/docs/journey-optimizer-b2b/user/admin/user-management) |
@@ -112,7 +112,7 @@ Admin Consoleで管理者として作業を開始する際に必要になる可�
 | [!DNL Marketo Measure] | [Adobe Admin Console Setup](https://experienceleague.adobe.com/ja/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup) |
 | [!DNL Mix Modeler] | [Access controls](https://experienceleague.adobe.com/ja/docs/mix-modeler/using/data-governance/access-controls) |
 | [!DNL Pass] | [Get started with Account IQ](https://experienceleague.adobe.com/en/docs/pass/aiq-help/get-started) |
-| [!DNL Target] | [Administrator first steps](https://experienceleague.adobe.com/ja/docs/target/using/administer/start-target) <p> [User management](https://experienceleague.adobe.com/ja/docs/target/using/administer/manage-users/user-management) |
+| [!DNL Target] | [Administrator first steps](https://experienceleague.adobe.com/ja/docs/target/using/administer/start-target) <p> [User management](https://experienceleague.adobe.com/en/docs/target/using/administer/manage-users/user-management) |
 | [!DNL Workfront] | [Manage users in the Adobe Admin Console](https://experienceleague.adobe.com/ja/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console) |
 
 -->
@@ -126,10 +126,10 @@ Admin Consoleで管理者として作業を開始する際に必要になる可�
 * [Commerce](https://experienceleague.adobe.com/ja/docs/commerce-admin/start/admin/ims/adobe-ims-config)
 * [Dynamic Media Classic](https://experienceleague.adobe.com/ja/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
 * [Experience Manager as a Cloud Service](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/onboarding/journey/admin-console)
-* [Experience Platform](https://experienceleague.adobe.com/ja/docs/experience-platform/access-control/ui/overview)および[Data Collection](https://experienceleague.adobe.com/ja/docs/experience-platform/collection/permissions)
+* [Experience Platform](https://experienceleague.adobe.com/ja/docs/experience-platform/access-control/ui/overview)および[Data Collection](https://experienceleague.adobe.com/en/docs/experience-platform/collection/permissions)
 * [GenStudio for Performance Marketing](https://experienceleague.adobe.com/ja/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
 * [Journey Optimizer](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/access-control/permissions)
-* [Journey Optimizer B2B edition](https://experienceleague.adobe.com/ja/docs/journey-optimizer-b2b/user/admin/user-management)
+* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/ja/docs/journey-optimizer-b2b/user/admin/user-management)
 * [Journey Orchestration](https://experienceleague.adobe.com/ja/docs/journeys/using/starting-with-journeys/access-management)
 * [Marketo Engage](https://experienceleague.adobe.com/ja/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/subscription-and-user-migration/understanding-marketo-subscription-and-user-migration-to-the-adobe-admin-console)
 * [Marketo Measure](https://experienceleague.adobe.com/ja/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
