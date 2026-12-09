@@ -3,9 +3,6 @@ title: 地域データの収集
 description: CX Enterpriseの地域別データ収集の詳細。
 exl-id: 295e9736-2a58-48a8-9968-5dfa33b70d95
 TQID: https://experienceleague.adobe.com/hjHQDRoNOP2e6pKhKHB9DZaII2o8eJVzL5wjRzaMFwM
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -20,7 +17,7 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a714343bc3e17145e51fd99f64690e7d69ab4d9d
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '399'
 ht-degree: 1%
@@ -36,7 +33,7 @@ Adobe CX Enterpriseでは、Regional Data Collection （RDC）を使用して、
 
 ## ファーストパーティデータの収集
 
-1st パーティデータの収集は、CNAMEを実装して、独自のドメインを介してデータをAdobeに転送します。 お使いのRDC タイプは、[Adobe管理証明書プログラム &#x200B;](adobe-managed-cert.md)のセットアップ プロセスの一部として選択されています。 RDC タイプを確認または更新するには、Adobe アカウントチームにお問い合わせください。 次のRDC タイプと関連するデータセンターを使用できます。
+1st パーティデータの収集は、CNAMEを実装して、独自のドメインを介してデータをAdobeに転送します。 お使いのRDC タイプは、[Adobe管理証明書プログラム ](adobe-managed-cert.md)のセットアップ プロセスの一部として選択されています。 RDC タイプを確認または更新するには、Adobe アカウントチームにお問い合わせください。 次のRDC タイプと関連するデータセンターを使用できます。
 
 | RDC タイプ | データ収集センター |
 | --- | --- |
@@ -62,4 +59,4 @@ _*China RDCにはChina Performance Optimization アドオンパッケージが�
 
 _*China Performance Optimization アドオンパッケージが必要です。 詳しくは、上記の1st パーティデータ収集の節を参照してください。_
 
-CDNを介して[&#x200B; サードパーティのオリジン &#x200B;](cdn.md#third-party-origin)にルーティングされたデータは、常にデフォルトのRDC タイプを使用します。
+CDNを介して[ サードパーティのオリジン ](cdn.md#third-party-origin)にルーティングされたデータは、常にデフォルトのRDC タイプを使用します。
