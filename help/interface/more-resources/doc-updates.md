@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
+source-git-commit: 9c7dcad8306e5407879e6cdb689a755728827e56
 workflow-type: tm+mt
 source-wordcount: '872'
 ht-degree: 35%
@@ -116,7 +116,7 @@ Slack通知[&#128279;](../features/account-preferences.md#subscribe-to-slack-not
 ## 2021年10月28日（PT）
 
 | 機能 | 説明 |
-| ------- | ------- |
+| --- | --- |
 | ホームページ | CX Enterpriseのホームフッター情報は、環境設定の「法的通知」や「言語の選択」など、ユーザープロファイルカードに移動されました。 |
 | AEP ダッシュボード | [!DNL Helios Lite] は、Experience Platform ウィジェット作成ワークフロー内におけるグラフのレコメンデーションを提供します。 データ選択（現在は単一変数データ選択）を指定した場合、helios はそのデータ選択に伴う適切なビジュアライゼーションを推奨します。 |
 | AEP ダッシュボード | [!DNL Instory] は、グラフに ML ベースの書き込みナレーションとキャプションを提供します。 AEP ダッシュボードページのグラフに、データの大きな変更点やインシデントを示す箇条書きを追加します。 |
@@ -124,7 +124,7 @@ Slack通知[&#128279;](../features/account-preferences.md#subscribe-to-slack-not
 ## 2021年10月13日（PT）
 
 | 機能 | 説明 |
-| ------- | ------- |
+| --- | --- |
 | 統合検索 | 統合検索では、引き続き検索インデックスにオブジェクトタイプが追加されます。 この更新では、グローバル検索で、Experience League コンテンツ全体および次の Journey Optimizer オブジェクトタイプを横断して検索できるようになりました。 <ul><li>データセット</li><li>宛先</li><li>クエリ</li><li>スキーマ</li><li>セグメント</li><li>ソース</li><li>オファー</li><li>コンポーネント</li><li>メッセージ</li><li>ジャーニー</li></ul> |
 | 製品の使用状況データへの同意 | 初回ログイン時に、CX Enterpriseの使用状況データに基づいて、Adobeがチュートリアル、ガイド、クイックヒント、レコメンデーション、学習ビデオなど、役立つパーソナライズされたコンテンツを提供する方法に関する環境設定を送信するように求められます。 このリクエストでは、これらのデータの収集と使用に関する環境設定を <https://experience.adobe.com/preferences> で更新することも求められます。 |
 
@@ -146,7 +146,7 @@ CX Enterpriseへのアクセス、グローバル検索、環境設定、通知�
 
 ## 2020年8月19日（PT）
 
-ポリシー情報を含む[CX Enterprise ユーザーの詳細を表示（管理ツール） &#x200B;](../administration/admin-tool-experience-cloud.md)に更新しました。
+ポリシー情報を含む[CX Enterprise ユーザーの詳細を表示（管理ツール） &#x200B;](../administration/admin-tool.md)に更新しました。
 
 ## 2020年5月19日（PT）
 
@@ -165,7 +165,7 @@ CX Enterpriseへのアクセス、グローバル検索、環境設定、通知�
 
 ## 2020年2月20日（PT）
 
-[CX Enterprise ユーザーの詳細を表示（管理ツール） &#x200B;](../administration/admin-tool-experience-cloud.md)を追加しました。
+[CX Enterprise ユーザーの詳細を表示（管理ツール） &#x200B;](../administration/admin-tool.md)を追加しました。
 
 ## 更新日：2018年9月5日（PT）
 
@@ -210,4 +210,3 @@ CX Enterpriseへのアクセス、グローバル検索、環境設定、通知�
 ## 2014年5月22日（PT）
 
 [Audiences](../services/audiences/overview.md)のドキュメントを追加しました
-

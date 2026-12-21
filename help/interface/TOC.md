@@ -5,21 +5,21 @@ breadcrumb-title: CX Enterpriseのインターフェイスと管理
 title: CX Enterprise インターフェイスおよび管理ガイド
 description: CX Enterpriseのインターフェイスと管理の詳細。 AI、管理、共有サービス、データ収集、Cookie、リリースノート、FAQに関するトピックを参照できます。
 index: true
-source-git-commit: 8a12be4ae959319068585c1593d2ddfe24ffc0c3
+source-git-commit: fd34ce3c983478c3efe2358b6fc90b30574936ce
 workflow-type: tm+mt
 source-wordcount: '214'
-ht-degree: 57%
+ht-degree: 59%
 ---
 # CX Enterpriseのインターフェイスと管理 {#interface}
 
 + [CX Enterpriseのインターフェイスと管理](/help/interface/home.md)
 + 基本を学ぶ {#get-started}
-  + [CX Enterpriseの導入方法](/help/interface/get-started-using-cxe.md)
+  + [CX Enterprise 使用の基本を学ぶ](/help/interface/get-started-using-cxe.md)
 + 管理 {#administration}
   + [アカウントの環境設定と通知](/help/interface/features/account-preferences.md)
   + [ブラウザーと言語のサポート](/help/interface/browser-language.md)
   + [ユーザーおよび製品の管理](/help/interface/administration/admin-console.md)
-  + [管理ツール](/help/interface/administration/admin-tool-experience-cloud.md)
+  + [管理ツール](/help/interface/administration/admin-tool.md)
   + [組織とアカウントのリンク](/help/interface/administration/organizations.md)
   + [統合](/help/interface/administration/integrations.md)
   + [統合検索](/help/interface/features/search.md)
@@ -31,7 +31,7 @@ ht-degree: 57%
   + [共有フォルダーへのアセットのアップロード](/help/interface/services/assets/upload.md)
   + [アセットファイルを共有するための要件](/help/interface/services/assets/file-reqs.md)
   + [共有フォルダーの動作](/help/interface/services/assets/behavior.md)
-+ 人物 {#services}
++ 顧客 {#services}
   + [共有機能について](/help/interface/services/overview.md)
   + [基本を学ぶ](/help/interface/services/getting-started.md)
   + オーディエンスライブラリ {#audiences}
