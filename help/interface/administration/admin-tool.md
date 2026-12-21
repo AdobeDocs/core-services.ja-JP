@@ -66,7 +66,7 @@ CX Enterpriseへの管理アクセス権が必要です。
 | --- | --- |
 | [!UICONTROL 名前] | ユーザーの姓と名。 Select詳細を表示するには、ユーザー名を指定します。 |
 | [!UICONTROL メール] | ユーザーのアカウントに関連付けられているメールアドレス。 |
-| [!UICONTROL ID タイプ] | ユーザのアカウントの ID タイプです。 詳しくは、「[Adobe Admin ConsoleのIDの種類](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html)」を参照してください。 |
+| [!UICONTROL ID タイプ] | ユーザのアカウントの ID タイプです。 詳しくは、「[Adobe Admin ConsoleのIDの種類](https://helpx.adobe.com/jp/business/enterprise/identity-sso/set-up-identity/identity-types.html)」を参照してください。 |
 | [!UICONTROL ソリューション] | CX Enterpriseのアプリケーションにアクセスできます。 |
 | [!UICONTROL 最終ログイン &#x200B;] | ユーザーがCX Enterpriseにログインした最新の日時。 |
 
@@ -100,7 +100,7 @@ CX Enterpriseへの管理アクセス権が必要です。
 * 名前
 * メール
 * ユーザー名。 Federated ID アカウントでは、電子メールアドレスとは異なるユーザー名を使用できます。
-* [ID タイプ](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html)
+* [ID タイプ](https://helpx.adobe.com/jp/business/enterprise/identity-sso/set-up-identity/identity-types.html)
 * 国
 * 最終ログイン
 
@@ -189,4 +189,4 @@ CX Enterpriseへの管理アクセス権が必要です。
 
 ## このトピックに関するその他のヘルプ {#more-help}
 
-* [Adobe Admin Consoleでのユーザーの管理](https://helpx.adobe.com/business/enterprise/users/understand-user-management/user-management-overview.html)
+* [Adobe Admin Consoleでのユーザーの管理](https://helpx.adobe.com/jp/business/enterprise/users/understand-user-management/user-management-overview.html)
